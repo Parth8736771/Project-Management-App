@@ -1,0 +1,95 @@
+/* CSS Variables for Themes */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #000000;
+    --navbar-bg: #f8f9fa;
+    --navbar-text: #000000;
+    --link-color: #0366d6;
+    --btn-primary-bg: #1b6ec2;
+    --btn-primary-border: #1861ac;
+    --btn-primary-text: #fff;
+    --code-color: #e01a76;
+    --border-color: #dee2e6;
+    --card-bg: #ffffff;
+    --card-text: #000000;
+    --muted-text: #6c757d;
+    --list-group-bg: #ffffff;
+    --list-group-text: #000000;
+}
+
+.dark {
+    --bg-color: #121212;
+    --text-color: #ffffff;
+    --navbar-bg: #333333;
+    --navbar-text: #ffffff;
+    --link-color: #4dabf7;
+    --btn-primary-bg: #4dabf7;
+    --btn-primary-border: #339af0;
+    --btn-primary-text: #000;
+    --code-color: #ff6b9d;
+    --border-color: #495057;
+    --card-bg: #1e1e1e;
+    --card-text: #ffffff;
+    --muted-text: #adb5bd;
+    --list-group-bg: #1e1e1e;
+    --list-group-text: #ffffff;
+}
+
+/* Apply variables */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.navbar {
+    background-color: var(--navbar-bg) !important;
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+    color: var(--navbar-text) !important;
+}
+
+a {
+    color: var(--link-color);
+}
+
+.btn-primary {
+    background-color: var(--btn-primary-bg);
+    border-color: var(--btn-primary-border);
+    color: var(--btn-primary-text);
+}
+
+code {
+    color: var(--code-color);
+}
+
+.border-bottom {
+    border-color: var(--border-color) !important;
+}
+
+/* Bootstrap component overrides */
+.card {
+    background-color: var(--card-bg);
+    color: var(--card-text);
+    border-color: var(--border-color);
+}
+
+.list-group-item {
+    background-color: var(--list-group-bg);
+    color: var(--list-group-text);
+    border-color: var(--border-color);
+}
+
+.text-muted {
+    color: var(--muted-text) !important;
+}
+
+/* Provide sufficient contrast against white background */
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem var(--bg-color), 0 0 0 0.25rem #258cfb;
+}
